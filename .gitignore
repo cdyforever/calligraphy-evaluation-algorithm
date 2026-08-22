@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Models - download via `python download_models.py` or from GitHub Release
+calligraphy_evaluation/models/*.onnx
+calligraphy_evaluation/models/*.caffemodel
+calligraphy_evaluation/models/*.prototxt
+
+# Logs / temp
+*.log
