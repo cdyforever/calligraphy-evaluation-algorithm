@@ -30,6 +30,7 @@
 - [Scoring](#scoring)
 - [Models](#models)
 - [Project Layout](#project-layout)
+- [Algorithm Review and Optimization Notes](docs/ALGORITHM_REVIEW.md)
 - [Known Issues and Limitations](#known-issues-and-limitations)
 - [Contributing](#contributing)
 
