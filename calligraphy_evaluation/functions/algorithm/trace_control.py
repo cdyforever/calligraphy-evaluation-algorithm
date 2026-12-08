@@ -129,7 +129,7 @@ class ComputeTracesSimilarity(object):
         """ 获取骨架图像矩阵 """
         strokes_skel = []
         for stro_mat in stacked_mat:
-            stro_skel_mat = morphology.skeletonize(stro_mat, method='lee')
+            stro_skel_mat = (morphology.skeletonize(stro_mat, method='lee') > 0).astype(np.uint8) * 255
             _, stro_skel_mat = cv2.threshold(stro_skel_mat, 10, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
             # 当存在参照skel_mat时，尝试移动以向其覆盖
             if refer_skel_mat is not None:

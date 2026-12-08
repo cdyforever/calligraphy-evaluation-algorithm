@@ -24,3 +24,8 @@ tqdm~=4.61.1
 pandas~=1.2.4
 peewee~=3.15.1
 marshmallow~=3.17.0
+aiohttp
+peewee-async==0.7.2
+aiomysql
+motor
+qrcode

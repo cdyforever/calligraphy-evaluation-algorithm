@@ -376,7 +376,7 @@ class GetStrokesRelation(object):
 
     def _get_skeleton_mat(self, stroke_mat):
         """ 获取笔划图像的骨架, 注意需要3 * 3 膨胀 """
-        skelete_mat = morphology.skeletonize(stroke_mat, method='lee')
+        skelete_mat = (morphology.skeletonize(stroke_mat, method='lee') > 0).astype(np.uint8) * 255
         skelete_mat = cv2.dilate(skelete_mat, kernel=np.ones((3, 3), dtype=np.uint8))
         return skelete_mat
 
